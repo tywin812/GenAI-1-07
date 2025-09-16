@@ -26,7 +26,7 @@ On first run, the script will download required NLTK resources (stopwords, punkt
 
 ## Usage
 
-Run the script directly or through uv:
+Run the script:
 
 ```
 python src/rake_keyword_extraction.py -f data/sample.txt --top-k 10
@@ -34,8 +34,8 @@ python src/rake_keyword_extraction.py -f data/sample.txt --top-k 10
 ```
 
 Flags:
-- `-f, --file PATH` — read text from a UTF-8 file; otherwise a sample is used
-- `--top-k INT` — number of top phrases to print (default: 5)
+- `-f, --file` — read text from a UTF-8 file; otherwise a sample is used
+- `--top-k` — number of top phrases to print (default: 5)
 - `--explain` — print score decomposition per phrase
 - `--normalize` — print scores normalized to [0..1] by the max in Top-K
 
