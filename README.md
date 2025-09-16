@@ -12,6 +12,9 @@ Extract top-N key phrases from text using RAKE (Rapid Automatic Keyword Extracti
 Install uv(if needed) and sync dependencies:
 
 ```
+git clone https://github.com/tywin812/GenAI-1-07.git
+cd GenAI-1-07
+
 # Install uv
 curl -LsSf https://astral.sh/uv/install.sh | sh
 echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
@@ -29,7 +32,7 @@ On first run, the script will download required NLTK resources (stopwords, punkt
 Run the script:
 
 ```
-python src/rake_keyword_extraction.py -f data/sample.txt --top-k 10
+python src/rake_keyphrase_extraction.py -f data/sample.txt --top-k 5 --language english
 
 ```
 
